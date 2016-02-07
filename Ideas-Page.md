@@ -2,6 +2,9 @@
 #####Idea One
 Motion Controlled RC Copter
 
+![](https://courses.cit.cornell.edu/ee476/FinalProjects/s2010/ssc88_egl27/images/main/lefthandcontroller.jpg)
+![](http://www.rchelicopterfun.com/images/Blade450FlyingTitle_500pics.gif)
+
 **Who:**
 The copter is a simple toy designed for most people whether children or adult.
 
@@ -19,4 +22,46 @@ Given the size of a typical RC Copter, where it should be used shouldn't be vast
 
 **How:** 
 The outputs for the RC Copter is identical to any actual RC Copter which goes along the line of the copter receives a specific signal from a remote which prompt it to move in the direction it desires but the input is where it vastly differs. Due to the remote being replaced from an actual remote to things that can capture motion such as a glove, the input would then be the user and the gloves that follow with specific motion creating specific instruction. 
+
+#####Idea Two
+
+
+**Who:**
+
+
+**What:**
+
+
+**When:**
+
+
+**Why:** 
+
+
+**Where:**
+
+
+**How:** 
+
+
 #### Fantasy Idea
+Floating Chair
+![](http://img08.deviantart.net/bba2/i/2009/172/8/7/flying_chair_by_cabg.jpg)
+
+**Who:**
+A simple chair with the ability to float. It can be used by everyone especially for elderly and the disabled.
+
+**What:**
+A simple chair that floats and moves around. It isn't use for any actual purpose except it floats and it'll be kind of cool.
+
+**When:**
+Anytime anyone wishes to sit or travel over small distance. It could be used at any time in general.
+
+**Why:**
+The floating chair allows for mobility even while a person is sitting. It can be used to organize events and instead of having group of people hauling chair from one place to another, the chair could be programmed to move or organize itself. 
+
+**Where:**
+The chair could be used anywhere from indoor to outdoor as it is simply just a chair. Although weather and other climate might produce some negative effect to the chair as they are battery powered.
+
+**How:** 
+The chairs could be propelled by some form of gravitational device. The user with a controller and a touch screen pad on the armrest gives direction to which the chair would response with said gravitational device to move around. 
