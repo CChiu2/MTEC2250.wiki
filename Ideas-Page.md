@@ -24,25 +24,25 @@ Given the size of a typical RC Copter, where it should be used shouldn't be vast
 The outputs for the RC Copter is identical to any actual RC Copter which goes along the line of the copter receives a specific signal from a remote which prompt it to move in the direction it desires but the input is where it vastly differs. Due to the remote being replaced from an actual remote to things that can capture motion such as a glove, the input would then be the user and the gloves that follow with specific motion creating specific instruction. 
 
 #####Idea Two
-
+Automatic Teeth Flosser
 
 **Who:**
-
+The device can be used by anyone.
 
 **What:**
-
+The Teeth Flosser makes the teeth flossing process automatic.
 
 **When:**
-
+The device will be used when managing dental hygiene. 
 
 **Why:** 
-
+The automatic teeth flosser hasten the processing of flossing teeth by making it automatic
 
 **Where:**
-
+Due to the small size of the device it can be used anywhere from outdoor to indoor.
 
 **How:** 
-
+The teeth flosser is control by a simple input where a button or a switch can activate a motor powered device to moves a teeth flosser automatically in between two motion. The output being the floss itself, a user can line the flosser in between their teeth, activate the flosser for a few seconds and move on to the next set of teeth. 
 
 #### Fantasy Idea
 Floating Chair
