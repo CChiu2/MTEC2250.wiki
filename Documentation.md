@@ -1,0 +1,23 @@
+1. Who is it for?:
+
+The project can be given to any typical demographic with the exception of children that's too young of age such as eight or ten. Preferably, the demographic is anyone older than ten and younger than seventy in any type of community as long as there isn't a great deal of weather hazard. Urban, suburban and even rural setting will be ideal. 
+
+2.What is it for?:
+
+Its main purpose is for entertainment purposes. It is used and played was as a toy but it could be developed as an experiment or a template for other similar project. 
+
+3. When will it be used?:
+
+The project is a simple RC Copter with motion control, it'll work in any places with RC Copters. The environment will not affect the project a great deal. It only requires somewhat open space depending on the size of the copters but otherwise it can be used in nearly all environment with the exception places that is experiencing bad weather.
+
+4. Material Used:
+
+An RC Copter that's pre-build and a pair of glove for motion control. It'll require a micro-controller such as the arduino and it would be used to communicate between two arduino. One will be located in the gloves while one is located in the copter. Buttons for on and off as well as wires to connect the different component will also be required.
+
+5. Why does this need to exist:
+
+Its simply build for the purpose of entertainment and more technically advance toy. It also serve as a template for other project that uses motion sensor to control movements of other object in the case that we need to control something remotely. 
+
+6. How Does it Work:
+
+The copter will function like it was made originally except the controller is replaced with a pair of glove with motion sensor. Specific gestures and movement will direct the copter in a specific direction and a mixture of both left and right hand will allow it to move in different directions. 
