@@ -60,3 +60,7 @@
   `delay(1000);`
 
 `}`
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Red%20Small.jpg)
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Yellow%20Small.jpg)
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Green%20Small.jpg)
