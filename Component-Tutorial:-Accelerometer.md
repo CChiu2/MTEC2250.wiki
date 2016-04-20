@@ -23,3 +23,7 @@ PICTURE OF SET UP HERE
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2010.PNG)
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2011.PNG)
+
+PICTURE OF RESET SERIAL 
+
+PICTURE OF WHOLE CODE
