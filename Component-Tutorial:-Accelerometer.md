@@ -26,7 +26,7 @@
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutoral%2012.PNG)
 
-![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2014.PNG)
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2016.PNG)
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2013.PNG)
 
