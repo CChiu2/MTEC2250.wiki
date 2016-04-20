@@ -30,3 +30,4 @@ PICTURE OF SET UP HERE
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2013.PNG)
 
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2015.PNG)
