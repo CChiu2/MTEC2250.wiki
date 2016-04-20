@@ -24,6 +24,9 @@ PICTURE OF SET UP HERE
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2011.PNG)
 
-PICTURE OF MODIFIED SERIAL AND CODE
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutoral%2012.PNG)
 
-PICTURE OF WHOLE CODE
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2014.PNG)
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%2013.PNG)
+
