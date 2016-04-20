@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%201%20Edited.PNG)
 
-![]((https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Setup.PNG)
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Setup.PNG)
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Tutorial%202%20Edited.PNG)
 
