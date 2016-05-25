@@ -63,6 +63,8 @@ Due to time and resource restrain the project have to be simplified. Instead of 
 I tested the motor via different mean and determine that it wasn't a power problem. The other problem was that whenever I run a code and the motor begin to run, the arduino board suddenly fail to sync and every time I have to unplug the USB cable and re-plug it in to upload the code again. I suspect that this is a problem that links to the component. The motor requires a specific diode and transistor to control it unfortunately I do not have the proper component. When I did however, I found that the leg of the diode didn't even fit the breadboard. 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Motor.JPG)
 
+The picture above shows the transistor and diode I used originally that came in the arduino box. 
+
 [Resources for DC Motor: How to Spin a DC Motor with the Arduino](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
 
 [Resources for DC Motor: Overview of DC Motor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
