@@ -61,6 +61,7 @@ Much of the testing after this is more code orientated such as using transferrin
 Due to time and resource restrain the project have to be simplified. Instead of a portable battery, the power source will come directly from the computer via USB cables. The other aspect that was simplified was the copter itself. Lacking the resource to hack into a copter the interaction was simplified to moving the main controller which causes a motor to spin simulating what would happen if it was a full copter. However, the motor did not work as planned. The motor was spinning by itself regardless of the code. 
 
 I tested the motor via different mean and determine that it wasn't a power problem. The other problem was that whenever I run a code and the motor begin to run, the arduino board suddenly fail to sync and every time I have to unplug the USB cable and re-plug it in to upload the code again. I suspect that this is a problem that links to the component. The motor requires a specific diode and transistor to control it unfortunately I do not have the proper component. When I did however, I found that the leg of the diode didn't even fit the breadboard. 
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Motor.JPG)
 
 [Resources for DC Motor: How to Spin a DC Motor with the Arduino](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
 
