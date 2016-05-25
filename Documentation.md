@@ -30,5 +30,6 @@ The next piece of component I was working with is the most essential, being the 
 
 Chart below explain which signal correspond with which pin on the arduino for the specific library
 ![](https://github.com/CChiu2/MTEC2250/blob/master/Chart%20for%20Nrf.PNG?raw=true)
+(Picture is included in the link for other types of arduino or library)
 
 [Resource for Nrf24l01](https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo)
