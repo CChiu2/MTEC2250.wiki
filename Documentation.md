@@ -35,3 +35,11 @@ Chart below explain which signal correspond with which pin on the arduino for th
 
 [Resource for Nrf24l01](https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo)
 
+![](https://github.com/CChiu2/MTEC2250/blob/master/IMG_1601.JPG)
+
+The Nrf24l01 is prone to power problem but having the base module eliminate most of those problems and allow the Nrf to receive 5V directly. The Nrf24l01 can act as both transmitter and receiver but for this project I do not need them to switch and in fact would be better if they do not switch roles. The code for them to switch roll was erased. 
+
+In trying to figure out the code for the Nrf, I started with the GettingStarted example as the website recommended and took pieces of that code necessary to start the communication between the two Nrf24l01 and took out parts that were not necessary. 
+
+Additional Note:
+Beware of the nrf24l01 limited range and it can be rather delicate(but most likely the wire can come off easily) and may be prone to fail but most of the time it manage to send the signal without problem. 
