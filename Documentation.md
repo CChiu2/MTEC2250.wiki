@@ -83,3 +83,11 @@ The first two line is part of the Nrf24l0 and simply calls the library. The next
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%202.JPG)
 
 These codes set up the radio and the object MyData is created to store the data I get from the accelerometer.
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%203.JPG)
+
+Additional set up for the radio. These code open the communication for the two Nrf24l01 as well as set up the analog pins for the accelerometer.
+
+![](https://github.com/CChiu2/MTEC2250/blob/master/Code%204.JPG)
+
+These codes are specifically for the transmitter. It check if there is a connection between the two Nrf2fl01.
