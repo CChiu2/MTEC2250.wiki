@@ -95,3 +95,5 @@ These codes are specifically for the transmitter. It check if there is a connect
 ![](https://github.com/CChiu2/MTEC2250/blob/master/Code%205.JPG)
 
 The final block of code output either two result. The first being a failure in which the Nrf24l01 fails to send, the second sends the data from the acceleromter as well as print them in the serial window for ensure the two Nrf24l01 are transmitting and receiving the same data.
+
+####Code for Reciever:(NOT ENTIRELY FUNCTIONAL, IT RECIEVES THE DATA BUT THE CODE FOR THE MOTOR DOES NOT WORK)
