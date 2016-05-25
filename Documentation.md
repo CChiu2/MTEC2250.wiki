@@ -76,6 +76,7 @@ The picture above shows the transistor and diode I used originally that came in 
 [Resources for DC Motor: Overview of DC Motor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
 
 #### The Code for the Transmitter:(FUNCTIONAL)
+Note: The accelerometer can change their rest states based on where they are located. They will originally output numbers from 300-500 so therefore the code might require some test and changes. To organize things, its better to subtract the number of the rest state in analogRead(Axis) so the output will be close to 0. 
 ![](https://github.com/CChiu2/MTEC2250/blob/master/Code%20for%20Nrf.JPG)
 
 The first two line is part of the Nrf24l0 and simply calls the library. The next three line is to setup the variables to store the accelerometer's data.
@@ -96,4 +97,6 @@ These codes are specifically for the transmitter. It check if there is a connect
 
 The final block of code output either two result. The first being a failure in which the Nrf24l01 fails to send, the second sends the data from the acceleromter as well as print them in the serial window for ensure the two Nrf24l01 are transmitting and receiving the same data.
 
-####Code for Reciever:(NOT ENTIRELY FUNCTIONAL, IT RECIEVES THE DATA BUT THE CODE FOR THE MOTOR DOES NOT WORK)
+####Code for Receiver:(NOT ENTIRELY FUNCTIONAL, IT RECIEVES THE DATA BUT THE CODE FOR THE MOTOR DOES NOT WORK)
+The set up for the receiver is identical except for one line.
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%206.JPG)
