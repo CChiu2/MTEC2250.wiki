@@ -75,7 +75,7 @@ The picture above shows the transistor and diode I used originally that came in 
 
 [Resources for DC Motor: Overview of DC Motor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
 
-#### The Code:
+#### The Code for the Transmitter:(FUNCTIONAL)
 ![](https://github.com/CChiu2/MTEC2250/blob/master/Code%20for%20Nrf.JPG)
 
 The first two line is part of the Nrf24l0 and simply calls the library. The next three line is to setup the variables to store the accelerometer's data.
