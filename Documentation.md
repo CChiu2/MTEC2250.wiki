@@ -25,6 +25,9 @@ The copter will function like it was made originally except the controller is re
 
 To complete this project I approached it from one component to the other. I move from one component to the next until I understand how the component work in hardware and software and then proceeded to combine them to form my project. The first of the component I worked with is the accelerometer since it is the simplest and I needed to do a tutorial on it. Getting the accelerometer to work took very little effort and it is rather simple. For documentation on accelerometer goto the tutorial.
 
+#### Important Reminder Regarding the Accelerometer:
+When I was testing the accelerometer combined with the Nrf24l01 I ran into an odd problem where all three axis output 1023 over and over. This was obviously inaccurate and it wasn't later till I realize what was wrong. Please remember that VCC not only goes to 3.3V but also to analog reference. Due to this requirement, an additional breadboard is required to link VCC to 3.3V and then to analog reference. 
+
 #### Nrf24l01:
 The next piece of component I was working with is the most essential, being the nrf24l01. The instruction were simple enough but I had difficulty installing it in the beginning. One of the board overheated and after re-checking the wire I discover I mixed up the VCC wire and the ground wire causing the arduino to overheat. The Nrf24l01 also require its own library to be downloaded and added into the arduino program. Using school computers, that mean I have to re-download these library every time I use them. 
 
