@@ -24,12 +24,12 @@ The copter will function like it was made originally except the controller is re
 
 To complete this project I approached it from one component to the other. I move from one component to the next until I understand how the component work in hardware and software and then proceeded to combine them to form my project. The first of the component I worked with is the accelerometer since it is the simplest and I needed to do a tutorial on it. Getting the accelerometer to work took very little effort and it is rather simple. For documentation on accelerometer goto the tutorial.
 
-#### Important Reminder Regarding the Accelerometer:
+#### Important Reminder Regarding the Accelerometer:(FUNCTIONAL)
 When I was testing the accelerometer combined with the Nrf24l01 I ran into an odd problem where all three axis output 1023 over and over. This was obviously inaccurate and it wasn't later till I realize what was wrong. Please remember that VCC not only goes to 3.3V but also to analog reference. Due to this requirement, an additional breadboard is required to link VCC to 3.3V and then to analog reference. 
 
 #### The 3D Print 
 
-#### Nrf24l01:
+#### Nrf24l01:(FUNCTIONAL)
 The next piece of component I was working with is the most essential, being the nrf24l01. The instruction were simple enough but I had difficulty installing it in the beginning. One of the board overheated and after re-checking the wire I discover I mixed up the VCC wire and the ground wire causing the arduino to overheat. The Nrf24l01 also require its own library to be downloaded and added into the arduino program. Using school computers, that mean I have to re-download these library every time I use them. 
 
 Chart below explain which signal correspond with which pin on the arduino for the specific library
@@ -58,7 +58,7 @@ Originally, the nano was going to be used as they are designed to fit on the 3D 
 
 Much of the testing after this is more code orientated such as using transferring the data from the accelerometer to the other arduino. The Nrf24l01 library also have an example for transferring data by using an object. The data was successfully sent and any accelerometer data from the uno transfer to the other arduino but each time I take it apart either a wire comes loose or I forgot to plug a certain pin in(the analog reference on the accelerometer). When I did get it all figured out I decide to move onto the motor. 
 
-#### DC Motor:
+#### DC Motor:(NOT FUNCTIONAL)
 Due to time and resource restrain the project have to be simplified. Instead of a portable battery, the power source will come directly from the computer via USB cables. The other aspect that was simplified was the copter itself. Lacking the resource to hack into a copter the interaction was simplified to moving the main controller which causes a motor to spin simulating what would happen if it was a full copter. However, the motor did not work as planned. The motor was spinning by itself regardless of the code. 
 
 I tested the motor via different mean and determine that it wasn't a power problem. The other problem was that whenever I run a code and the motor begin to run, the arduino board suddenly fail to sync and every time I have to unplug the USB cable and re-plug it in to upload the code again. I suspect that this is a problem that links to the component. The motor requires a specific diode and transistor to control it unfortunately I do not have the proper component. When I did however, I found that the leg of the diode didn't even fit the breadboard. 
