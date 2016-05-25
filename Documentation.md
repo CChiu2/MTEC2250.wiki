@@ -99,4 +99,7 @@ The final block of code output either two result. The first being a failure in w
 
 ####Code for Receiver:(NOT ENTIRELY FUNCTIONAL, IT RECIEVES THE DATA BUT THE CODE FOR THE MOTOR DOES NOT WORK)
 The set up for the receiver is identical except for one line.
+
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%206.JPG)
+
+This line determines that this arduino will be the reciever
