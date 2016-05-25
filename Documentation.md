@@ -103,3 +103,7 @@ The set up for the receiver is identical except for one line.
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%206.JPG)
 
 This line determines that this arduino will be the reciever
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%207.JPG)
+
+This setup is also identical except instead of the accelerometer pins, it sets up the pin for the motor.
