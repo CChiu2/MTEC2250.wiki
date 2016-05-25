@@ -29,7 +29,10 @@ When I was testing the accelerometer combined with the Nrf24l01 I ran into an od
 
 #### The 3D Print:
 ![](https://github.com/CChiu2/MTEC2250/blob/master/3D%20Print.PNG)
+
 The 3D Model on OnShape
+
+The 3D print was design to fit the nano which it does perfectly. Unfortunately due to some trial and error, the uno was used instead but it still manage to fill the uno quite well. The holes on the side was design so it can sewn onto a glove. One of the wall of the 3D print was cut off for any part of the board that is sticking out of the print.
 
 #### Nrf24l01:(FUNCTIONAL)
 The next piece of component I was working with is the most essential, being the nrf24l01. The instruction were simple enough but I had difficulty installing it in the beginning. One of the board overheated and after re-checking the wire I discover I mixed up the VCC wire and the ground wire causing the arduino to overheat. The Nrf24l01 also require its own library to be downloaded and added into the arduino program. Using school computers, that mean I have to re-download these library every time I use them. 
