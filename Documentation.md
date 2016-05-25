@@ -51,4 +51,6 @@ Beware of the nrf24l01 limited range and it can be rather delicate(but most like
 
 ![](https://github.com/CChiu2/MTEC2250/blob/master/Nrf%20Glove.JPG?raw=true)
 
-The Transmitter Arduino Uno sewed onto a 3D print and on a glove.
+The Transmitter Arduino Uno sewed onto a 3D print and on a glove along with the accelerometer on a breadboard. 
+
+Originally, the nano was going to be used as they are designed to fit on the 3D print but since they required a special drive that only works on a mac I went back to using unos but the mac could not start two instance of the arduino IDE and I need both serial port to be open together. If I use one port the other will be forced to close. After testing it again today, I realize I could use two machine both of which are mac but the uno is already sewn onto the glove along with the 3D print so changing it back into nano isn't really a good option. 
