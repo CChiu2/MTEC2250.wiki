@@ -34,3 +34,4 @@ Chart below explain which signal correspond with which pin on the arduino for th
 (Picture is included in the link for other types of arduino or library)
 
 [Resource for Nrf24l01](https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo)
+
