@@ -107,3 +107,7 @@ This line determines that this arduino will be the reciever
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%207.JPG)
 
 This setup is also identical except instead of the accelerometer pins, it sets up the pin for the motor.
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%208.JPG)
+
+The code for the receiver. Like the transmitter it checks the connection and recieves the data. It prints out the accelerometer's data as well to ensure the data being transmitted is accurate. In addition, there's an if statement for the motor. When the y-axis changes from 0 to 50 or greater, the motor is to run.  
