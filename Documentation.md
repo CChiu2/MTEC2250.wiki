@@ -27,6 +27,10 @@ To complete this project I approached it from one component to the other. I move
 #### Important Reminder Regarding the Accelerometer:(FUNCTIONAL)
 When I was testing the accelerometer combined with the Nrf24l01 I ran into an odd problem where all three axis output 1023 over and over. This was obviously inaccurate and it wasn't later till I realize what was wrong. Please remember that VCC not only goes to 3.3V but also to analog reference. Due to this requirement, an additional breadboard is required to link VCC to 3.3V and then to analog reference. 
 
+#### Component:
+
+Will be updated
+
 #### The 3D Print:
 ![](https://github.com/CChiu2/MTEC2250/blob/master/3D%20Print.PNG)
 
