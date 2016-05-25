@@ -81,3 +81,5 @@ The picture above shows the transistor and diode I used originally that came in 
 The first two line is part of the Nrf24l0 and simply calls the library. The next three line is to setup the variables to store the accelerometer's data.
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2250/master/Code%202.JPG)
+
+These codes set up the radio and the object MyData is created to store the data I get from the accelerometer.
