@@ -58,4 +58,5 @@ Originally, the nano was going to be used as they are designed to fit on the 3D 
 Much of the testing after this is more code orientated such as using transferring the data from the accelerometer to the other arduino. The Nrf24l01 library also have an example for transferring data by using an object. The data was successfully sent and any accelerometer data from the uno transfer to the other arduino but each time I take it apart either a wire comes loose or I forgot to plug a certain pin in(the analog reference on the accelerometer). When I did get it all figured out I decide to move onto the motor. 
 
 [Resources for DC Motor: How to Spin a DC Motor with the Arduino](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
+
 [Resources for DC Motor: Overview of DC Motor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
