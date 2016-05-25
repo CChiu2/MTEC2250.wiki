@@ -74,3 +74,6 @@ The picture above shows the transistor and diode I used originally that came in 
 [Resources for DC Motor: How to Spin a DC Motor with the Arduino](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
 
 [Resources for DC Motor: Overview of DC Motor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/overview)
+
+#### The Code:
+![](https://github.com/CChiu2/MTEC2250/blob/master/Code%20for%20Nrf.JPG)
