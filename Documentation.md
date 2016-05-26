@@ -2,7 +2,7 @@
 
 The project can be given to any typical demographic with the exception of children that's too young of age such as eight or ten. Preferably, the demographic is anyone older than ten and younger than seventy in any type of community as long as there isn't a great deal of weather hazard. Urban, suburban and even rural setting will be ideal. 
 
-2.What is it for?:
+2. What is it for?:
 
 Its main purpose is for entertainment purposes. It is used and played was as a toy but it could be developed as an experiment or a template for other similar project. 
 
@@ -139,3 +139,4 @@ This setup is also identical except instead of the accelerometer pins, it sets u
 The code for the receiver. Like the transmitter it checks the connection and recieves the data. It prints out the accelerometer's data as well to ensure the data being transmitted is accurate. In addition, there's an if statement for the motor. When the y-axis changes from 0 to 50 or greater, the motor is to run.  
 
 #### For the Future: 
+Seeing as how simplified the project was for any future goals obviously the expansion of the gestural movement is first priority. Beside being able to just manipulate a motor by moving your head up it would be better to be able to move a flying helicopter and move its direction based on your hand. Basically, expanding into what the project originally was. Not to mention more refinement such as button to turn on the control and the helicopter as well as taking account to how it returns to your hand or land without crashing.
