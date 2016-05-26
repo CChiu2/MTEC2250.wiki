@@ -49,7 +49,9 @@ Transistor x1
 
 Diode x1 
 
-#### Project Simplification
+#### Project Simplification:
+
+Due to the limited resources and time for the project as oppose to a refined project with the copter following the motion of my hand I will just work on the most basic function. At first, if I can get the copter to move up or down while moving my hand up and down is enough but since hacking or modifying an existing copter is far more difficult, the project was simplified to just making a motor work via increase to the y-axis by moving the controller upward.
 
 #### The 3D Print:
 ![](https://github.com/CChiu2/MTEC2250/blob/master/3D%20Print.PNG)
