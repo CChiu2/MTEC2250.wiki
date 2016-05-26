@@ -29,7 +29,16 @@ When I was testing the accelerometer combined with the Nrf24l01 I ran into an od
 
 #### Component:
 
-Will be updated
+Nrf24l01 x2
+Arduino Uno x1
+Arduino Duemilanove x1
+Breadboard x1 
+Male to Female End Wires x16
+Male to Male Wire x7
+Accelerometer x1 
+DC Motor x1
+Transistor x1
+Diode x1 
 
 #### The 3D Print:
 ![](https://github.com/CChiu2/MTEC2250/blob/master/3D%20Print.PNG)
