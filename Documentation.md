@@ -49,6 +49,8 @@ Transistor x1
 
 Diode x1 
 
+#### Project Simplification
+
 #### The 3D Print:
 ![](https://github.com/CChiu2/MTEC2250/blob/master/3D%20Print.PNG)
 
